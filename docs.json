@@ -29,6 +29,7 @@
             "group": "Sua marca",
             "pages": [
               "marca/revisar-informacoes-da-marca",
+              "marca/editar-identidade-visual",
               "marca/atualizar-marca-pelo-instagram",
               "marca/enviar-materiais-da-marca",
               "marca/aprovar-estilo-visual"
